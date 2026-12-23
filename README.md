@@ -7,11 +7,11 @@
 # Hola, soy Alejandro Carrillo Pecci 👋
 ### Estudiante de Desarrollo de Aplicaciones Web (DAW) | Full-Stack Developer en formación
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/TU-URL-DE-LINKEDIN)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alejandro-carrillo-pecci-877928356/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/pecci05)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tu-email@ejemplo.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:peccicarrilloalejandro@gmail.com)
 
-📍 **Fuensanta / Martos (Jaén), España** · 🎯 **Buscando prácticas de DAW a partir del 1 de marzo de 2027**
+📍 **Fuensanta / Martos (Jaén), España** · 🎯 **Buscando prácticas de DAW para empezar a finales de Febrero 2027**
 
 </div>
 
@@ -24,7 +24,7 @@ Soy estudiante de 2.º curso de **Desarrollo de Aplicaciones Web (DAW)** en el *
 - 🚀 Actualmente reforzando **backend con Node.js/Express, PHP y Java**, y **frontend con TypeScript y Angular**.
 - 🐧 Administro mi propio **Ubuntu Server** (CLI, contenedores Docker y despliegue de servicios).
 - 🛠️ Me gusta entender cómo funcionan las cosas por dentro: desde el código hasta el hardware, la red y el despliegue.
-- 📚 Preparando el certificado **Cambridge B2 First (FCE)**.
+- 📚 TItulado en **Cambridge B1**.
 
 ---
 
@@ -60,22 +60,10 @@ Soy estudiante de 2.º curso de **Desarrollo de Aplicaciones Web (DAW)** en el *
 
 | Proyecto | Descripción | Tecnologías | Enlace |
 | :--- | :--- | :--- | :--- |
-| **Workout REST API** | API REST para gestión de entrenamientos desplegada en Render y documentada con Swagger/OpenAPI. | `Node.js` `Express` `Swagger` | [Demo](https://workoutapirestnodeacp.onrender.com) |
-| **Proyecto Fernan Events** | Sistema de gestión de eventos con arquitectura MVC y persistencia en base de datos relacional. | `Java` `MVC` `JDBC` `MySQL` | [Ver en GitHub](https://github.com/pecci05) |
-| **PC Showcase Web** | Web de catálogo y showcase de equipos personalizados con carruseles e interacciones dinámicas. | `HTML5` `CSS3` `JavaScript` `WordPress` | [Ver en GitHub](https://github.com/pecci05) |
+| **Workout REST API** | API REST para gestión de entrenamientos desplegada en Render y documentada con Swagger/OpenAPI. | `Node.js` `Express` `Swagger` | [Demo](https://github.com/pecci05/WorkoutBackendEntrenamiento) |
 
 ---
 
-### 📊 Estadísticas de GitHub
-
-<div align="center">
-
-![Estadísticas de pecci05](https://github-readme-stats.vercel.app/api?username=pecci05&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
-![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=pecci05&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
----
 
 ### 📫 Contacto
 
